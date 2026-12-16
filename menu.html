@@ -6,15 +6,16 @@
 <title>La Carte · NUDE — Coffee &amp; Healthy Food</title>
 <meta name="description" content="La carte de NUDE, Paris 17e : poké bowls, salad bowls, sandwiches, jus pressés, smoothies, protein shakes, douceurs et cafés.">
 <meta name="robots" content="noindex">
-<meta name="theme-color" content="#1E3B30">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%231E3B30'/%3E%3Ctext x='32' y='43' font-family='Georgia,serif' font-size='34' fill='%23F8F4EC' text-anchor='middle'%3EN%3C/text%3E%3C/svg%3E">
+<meta name="theme-color" content="#173026">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23173026'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='36' fill='%23F5F0E7' text-anchor='middle'%3EN%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
 </head>
-<body>
+<body class="has-hero">
 <a class="skip" href="#contenu">Aller au contenu</a>
+<div class="grain" aria-hidden="true"></div>
 <header class="site-header">
   <div class="wrap nav">
     <a class="brand" href="index.html" aria-label="NUDE, accueil"><b>NUDE</b><span>Coffee &amp; Healthy Food</span></a>
@@ -30,57 +31,73 @@
 </header>
 <main id="contenu">
   <section class="page-hero">
-    <div class="wrap grid">
-      <div class="reveal">
-        <span class="eyebrow">La Carte</span>
-        <h1>Une carte fraîche, <em style="font-style:italic;color:var(--clay)">colorée et gourmande.</em></h1>
+    <span class="index" aria-hidden="true">Menu</span>
+    <div class="wrap page-hero-inner">
+      <div>
+        <span class="eyebrow light">La Carte</span>
+        <h1>Une carte fraîche, <em>colorée et gourmande.</em></h1>
         <p class="lead">Des poké bowls sur riz vinaigré aux jus pressés, en passant par le specialty coffee : de quoi bien commencer la journée ou faire une pause déjeuner saine, sur place ou à emporter.</p>
       </div>
-      <div class="reveal d2"><img src="images/06-comida-bowls.svg" alt="Poké bowl, sandwich et viennoiserie chez NUDE" width="602" height="602"></div>
+      <div class="ph"><img src="images/06-comida-bowls.svg" alt="Poké bowl, sandwich et viennoiserie chez NUDE" width="602" height="602"><span class="frame" aria-hidden="true"></span></div>
     </div>
   </section>
 
-  <nav class="menu-nav" aria-label="Catégories de la carte">
-    <div class="wrap"><ul>
-      <li><a href="#poke">Poké Bowls</a></li>
-      <li><a href="#salades">Salad Bowls</a></li>
-      <li><a href="#sandwiches">Sandwiches</a></li>
-      <li><a href="#jus">Jus</a></li>
-      <li><a href="#electrolytes">Electrolytes</a></li>
-      <li><a href="#shots">Shots</a></li>
-      <li><a href="#smoothies">Smoothies</a></li>
-      <li><a href="#proteines">Protein Shakes</a></li>
-      <li><a href="#douceurs">Treats</a></li>
-      <li><a href="#cafes">Cafés</a></li>
-    </ul></div>
+  <nav class="menu-tabs" aria-label="Catégories de la carte">
+    <div class="wrap row">
+      <div class="groups" role="group" aria-label="Filtrer la carte">
+        <button type="button" data-group="all" aria-pressed="true">Tout</button>
+        <button type="button" data-group="food" aria-pressed="false">Food</button>
+        <button type="button" data-group="drinks" aria-pressed="false">Jus &amp; boissons</button>
+        <button type="button" data-group="sweets" aria-pressed="false">Douceurs</button>
+        <button type="button" data-group="coffee" aria-pressed="false">Cafés</button>
+      </div>
+      <ul>
+        <li><a href="#poke">Poké Bowls</a></li>
+        <li><a href="#salades">Salad Bowls</a></li>
+        <li><a href="#sandwiches">Sandwiches</a></li>
+        <li><a href="#jus">Jus</a></li>
+        <li><a href="#electrolytes">Electrolytes</a></li>
+        <li><a href="#shots">Shots</a></li>
+        <li><a href="#smoothies">Smoothies</a></li>
+        <li><a href="#proteines">Protein Shakes</a></li>
+        <li><a href="#douceurs">Treats</a></li>
+        <li><a href="#cafes">Cafés</a></li>
+      </ul>
+    </div>
   </nav>
+  <span id="food"></span>
 
-  <section class="menu-section" id="poke">
+  <section class="menu-section" id="poke" data-group="food">
     <div class="wrap menu-layout">
-      <aside class="menu-side reveal">
-        <img src="images/09-poke-bowl.svg" alt="Poké bowl au saumon" loading="lazy">
+      <aside class="menu-side wide reveal">
+        <div class="ph"><img src="images/09-poke-bowl.svg" alt="Poké bowl au saumon" loading="lazy"></div>
         <div>
-          <span class="eyebrow">Food</span>
-          <p class="muted">Sur riz vinaigré, généreux et colorés.</p>
+          <span class="cat-no">01 — Food</span>
+          <h2>Poké Bowls</h2>
+          <p>Sur riz vinaigré, généreux et colorés.</p>
+          <span class="from">Dès 11,90 €</span>
         </div>
       </aside>
       <div class="reveal d1">
-        <div class="menu-cat-head"><h2>Poké Bowls</h2><span class="from">Dès 11,90 €</span></div>
-                <div class="menu-grid">
-          <article class="item">
-            <div class="item-top"><h3>Aloha Salmon Poke</h3><span class="p">S 12,90 €<small>L 14,90 €</small></span></div>
+        <div class="menu-list">
+          <article class="mi">
+            <h3>Aloha Salmon Poke</h3>
+            <div class="prices"><span><small>S</small><b>12,90 €</b></span><span><small>L</small><b>14,90 €</b></span></div>
             <p>Saumon, avocat, mangue, chou, edamame, concombre</p>
           </article>
-          <article class="item">
-            <div class="item-top"><h3>Tunavocado Poke</h3><span class="p">S 11,90 €<small>L 13,90 €</small></span></div>
+          <article class="mi">
+            <h3>Tunavocado Poke</h3>
+            <div class="prices"><span><small>S</small><b>11,90 €</b></span><span><small>L</small><b>13,90 €</b></span></div>
             <p>Mousse de thon maison, avocat, chou, mangue, concombre</p>
           </article>
-          <article class="item">
-            <div class="item-top"><h3>Chicken Teriyaki Poke</h3><span class="p">S 11,90 €<small>L 13,90 €</small></span></div>
+          <article class="mi">
+            <h3>Chicken Teriyaki Poke</h3>
+            <div class="prices"><span><small>S</small><b>11,90 €</b></span><span><small>L</small><b>13,90 €</b></span></div>
             <p>Poulet teriyaki, avocat, mangue, chou, edamame, coriandre</p>
           </article>
-          <article class="item">
-            <div class="item-top"><h3>Veggie Tofu Poke <span class="pill">Vegan</span></h3><span class="p">S 11,90 €<small>L 13,90 €</small></span></div>
+          <article class="mi">
+            <h3>Veggie Tofu Poke <span class="pill">Vegan</span></h3>
+            <div class="prices"><span><small>S</small><b>11,90 €</b></span><span><small>L</small><b>13,90 €</b></span></div>
             <p>Tofu caramélisé, avocat, mangue, chou, carotte, edamame</p>
           </article>
         </div>
@@ -89,36 +106,42 @@
     </div>
   </section>
 
-  <section class="menu-section" id="salades">
+  <section class="menu-section alt" id="salades" data-group="food">
     <div class="wrap menu-layout">
       <aside class="menu-side reveal">
-        <img src="images/04-bowl-verde.svg" alt="Bowl vert à l’avocat" loading="lazy">
+        <div class="ph arch"><img src="images/04-bowl-verde.svg" alt="Bowl vert à l’avocat" loading="lazy"></div>
         <div>
-          <span class="eyebrow">Food</span>
-          <p class="muted">Des salades complètes, fraîches et équilibrées.</p>
+          <span class="cat-no">02 — Food</span>
+          <h2>Salad Bowls</h2>
+          <p>Des salades complètes, fraîches et équilibrées.</p>
+          <span class="from">Dès 11,90 €</span>
         </div>
       </aside>
       <div class="reveal d1">
-        <div class="menu-cat-head"><h2>Salad Bowls</h2><span class="from">Dès 11,90 €</span></div>
-                <div class="menu-grid">
-          <article class="item">
-            <div class="item-top"><h3>Nammos</h3><span class="p">S 11,90 €<small>L 13,90 €</small></span></div>
+        <div class="menu-list">
+          <article class="mi">
+            <h3>Nammos</h3>
+            <div class="prices"><span><small>S</small><b>11,90 €</b></span><span><small>L</small><b>13,90 €</b></span></div>
             <p>Salade, tomate, concombre, poivron, feta, olives kalamata, oignon rouge, croûtons de pain nordique</p>
           </article>
-          <article class="item">
-            <div class="item-top"><h3>Tunavocado Salade</h3><span class="p">S 11,90 €<small>L 13,90 €</small></span></div>
+          <article class="mi">
+            <h3>Tunavocado Salade</h3>
+            <div class="prices"><span><small>S</small><b>11,90 €</b></span><span><small>L</small><b>13,90 €</b></span></div>
             <p>Quinoa, mousse de thon maison, avocat, chou, poivrons, edamame, oignon rouge, olives</p>
           </article>
-          <article class="item">
-            <div class="item-top"><h3>Chicken Samui Bowl</h3><span class="p">S 11,90 €<small>L 13,90 €</small></span></div>
+          <article class="mi">
+            <h3>Chicken Samui Bowl</h3>
+            <div class="prices"><span><small>S</small><b>11,90 €</b></span><span><small>L</small><b>13,90 €</b></span></div>
             <p>Quinoa, poulet teriyaki, chou, avocat, mangue, tomates, carottes, coriandre, citron vert</p>
           </article>
-          <article class="item">
-            <div class="item-top"><h3>High Protein</h3><span class="p">S 12,90 €<small>L 14,90 €</small></span></div>
+          <article class="mi">
+            <h3>High Protein</h3>
+            <div class="prices"><span><small>S</small><b>12,90 €</b></span><span><small>L</small><b>14,90 €</b></span></div>
             <p>Quinoa, saumon, avocat, œuf, carotte, edamame, croûtons, oignon rouge</p>
           </article>
-          <article class="item">
-            <div class="item-top"><h3>Tofu Power Bowl <span class="pill">Vegan</span></h3><span class="p">S 11,90 €<small>L 13,90 €</small></span></div>
+          <article class="mi">
+            <h3>Tofu Power Bowl <span class="pill">Vegan</span></h3>
+            <div class="prices"><span><small>S</small><b>11,90 €</b></span><span><small>L</small><b>13,90 €</b></span></div>
             <p>Quinoa, tofu caramélisé, mangue, carotte, edamame, concombre, coriandre</p>
           </article>
         </div>
@@ -126,28 +149,32 @@
     </div>
   </section>
 
-  <section class="menu-section" id="sandwiches">
+  <section class="menu-section" id="sandwiches" data-group="food">
     <div class="wrap menu-layout">
-      <aside class="menu-side reveal">
-        <img src="images/08-sandwich-cafe.svg" alt="Sandwich servi avec un café latte" loading="lazy">
+      <aside class="menu-side wide reveal">
+        <div class="ph"><img src="images/08-sandwich-cafe.svg" alt="Sandwich servi avec un café latte" loading="lazy"></div>
         <div>
-          <span class="eyebrow">Food</span>
-          <p class="muted">Préparés à la commande, parfaits à emporter.</p>
+          <span class="cat-no">03 — Food</span>
+          <h2>Sandwiches</h2>
+          <p>Préparés à la commande, parfaits à emporter.</p>
+          <span class="from">6,90 €</span>
         </div>
       </aside>
       <div class="reveal d1">
-        <div class="menu-cat-head"><h2>Sandwiches</h2><span class="from">6,90 €</span></div>
-                <div class="menu-grid">
-          <article class="item">
-            <div class="item-top"><h3>Banh Mi</h3><span class="p">6,90 €</span></div>
+        <div class="menu-list">
+          <article class="mi">
+            <h3>Banh Mi</h3>
+            <div class="prices"><span><b>6,90 €</b></span></div>
             <p>Pain aux graines, sauce curry, poulet teriyaki ou mousse de thon, carottes pickles, concombre, coriandre, oignon rouge</p>
           </article>
-          <article class="item">
-            <div class="item-top"><h3>Grilled Tuna</h3><span class="p">6,90 €</span></div>
+          <article class="mi">
+            <h3>Grilled Tuna</h3>
+            <div class="prices"><span><b>6,90 €</b></span></div>
             <p>Pain de campagne, mousse de thon, carotte, olives, oignon rouge, emmental (toasté)</p>
           </article>
-          <article class="item">
-            <div class="item-top"><h3>Goat Cheese Focaccia <span class="pill">Végétarien</span></h3><span class="p">6,90 €</span></div>
+          <article class="mi">
+            <h3>Goat Cheese Focaccia <span class="pill">Végétarien</span></h3>
+            <div class="prices"><span><b>6,90 €</b></span></div>
             <p>Pesto rosso, fromage de chèvre, pousses d’épinard (toasté)</p>
           </article>
         </div>
@@ -155,168 +182,164 @@
     </div>
   </section>
 
-  <section class="menu-section" id="jus">
+  <section class="menu-section alt" id="jus" data-group="drinks">
     <div class="wrap menu-layout">
       <aside class="menu-side reveal">
-        <img src="images/07-zumos.svg" alt="Jus pressé et bowl de fruits" loading="lazy">
+        <div class="ph arch"><img src="images/07-zumos.svg" alt="Jus pressé et bowl de fruits" loading="lazy"></div>
         <div>
-          <span class="eyebrow">Juices</span>
-          <p class="muted">Neuf recettes de jus de fruits et légumes.</p>
+          <span class="cat-no">04 — Juices</span>
+          <h2>Jus pressés</h2>
+          <p>Neuf recettes de jus de fruits et légumes.</p>
+          <span class="from">6,90 €</span>
         </div>
       </aside>
       <div class="reveal d1">
-        <div class="menu-cat-head"><h2>Jus pressés</h2><span class="from">6,90 €</span></div>
-                <div class="simple-list">
-          <div class="s"><b>Morning Sun</b><span>Carotte, orange, citron</span></div>
-          <div class="s"><b>Green</b><span>Pomme granny, citron vert, gingembre</span></div>
-          <div class="s"><b>D-Tox</b><span>Pomme granny, céleri, concombre, citron vert</span></div>
-          <div class="s"><b>Fit Me In</b><span>Ananas, concombre, citron vert</span></div>
-          <div class="s"><b>Pine-Apple</b><span>Ananas, pomme granny, menthe, citron vert</span></div>
-          <div class="s"><b>Immunity Boost</b><span>Carotte, orange, pomme, gingembre</span></div>
-          <div class="s"><b>Master Cleanse</b><span>Céleri, épinard, pomme, citron, gingembre</span></div>
-          <div class="s"><b>Energizer</b><span>Pomme granny, pamplemousse, gingembre</span></div>
-          <div class="s"><b>Bye Doc</b><span>Betterave, carotte, pomme, gingembre</span></div>
+        <div class="drink-grid">
+          <div class="drink"><div class="drink-top"><h3>Morning Sun</h3><div class="prices"><span><b>6,90 €</b></span></div></div><p>Carotte, orange, citron</p></div>
+          <div class="drink"><div class="drink-top"><h3>Green</h3><div class="prices"><span><b>6,90 €</b></span></div></div><p>Pomme granny, citron vert, gingembre</p></div>
+          <div class="drink"><div class="drink-top"><h3>D-Tox</h3><div class="prices"><span><b>6,90 €</b></span></div></div><p>Pomme granny, céleri, concombre, citron vert</p></div>
+          <div class="drink"><div class="drink-top"><h3>Fit Me In</h3><div class="prices"><span><b>6,90 €</b></span></div></div><p>Ananas, concombre, citron vert</p></div>
+          <div class="drink"><div class="drink-top"><h3>Pine-Apple</h3><div class="prices"><span><b>6,90 €</b></span></div></div><p>Ananas, pomme granny, menthe, citron vert</p></div>
+          <div class="drink"><div class="drink-top"><h3>Immunity Boost</h3><div class="prices"><span><b>6,90 €</b></span></div></div><p>Carotte, orange, pomme, gingembre</p></div>
+          <div class="drink"><div class="drink-top"><h3>Master Cleanse</h3><div class="prices"><span><b>6,90 €</b></span></div></div><p>Céleri, épinard, pomme, citron, gingembre</p></div>
+          <div class="drink"><div class="drink-top"><h3>Energizer</h3><div class="prices"><span><b>6,90 €</b></span></div></div><p>Pomme granny, pamplemousse, gingembre</p></div>
+          <div class="drink"><div class="drink-top"><h3>Bye Doc</h3><div class="prices"><span><b>6,90 €</b></span></div></div><p>Betterave, carotte, pomme, gingembre</p></div>
         </div>
       </div>
     </div>
   </section>
 
-  <section class="menu-section" id="electrolytes">
+  <section class="menu-section" id="electrolytes" data-group="drinks">
     <div class="wrap menu-layout">
       <aside class="menu-side reveal">
         
+        <div class="ph arch"><img src="images/07-zumos.svg" alt="Jus pressé et bowl de fruits frais" loading="lazy"></div>
         <div>
-          <span class="eyebrow">Boissons</span>
-          <p class="muted">Des boissons légères et rafraîchissantes.</p>
+          <span class="cat-no">05 — Boissons</span>
+          <h2>Electrolyte Drinks</h2>
+          <p>Des boissons légères et rafraîchissantes.</p>
+          
         </div>
       </aside>
       <div class="reveal d1">
-        <div class="menu-cat-head"><h2>Electrolyte Drinks</h2></div>
-                <div class="menu-grid">
-          <article class="item">
-            <div class="item-top"><h3>Churchill</h3><span class="p">5 €</span></div>
-            <p>Citron, eau pétillante, fleur de sel</p>
-          </article>
-          <article class="item">
-            <div class="item-top"><h3>Spicy Lime</h3><span class="p">6,90 €</span></div>
-            
-          </article>
-          <article class="item">
-            <div class="item-top"><h3>Pink Lemonade</h3><span class="p">6,90 €</span></div>
-            
-          </article>
+        <div class="drink-grid">
+          <div class="drink"><div class="drink-top"><h3>Churchill</h3><div class="prices"><span><b>5 €</b></span></div></div><p>Citron, eau pétillante, fleur de sel</p></div>
+          <div class="drink"><div class="drink-top"><h3>Spicy Lime</h3><div class="prices"><span><b>6,90 €</b></span></div></div></div>
+          <div class="drink"><div class="drink-top"><h3>Pink Lemonade</h3><div class="prices"><span><b>6,90 €</b></span></div></div></div>
         </div>
       </div>
     </div>
   </section>
 
-  <section class="menu-section" id="shots">
+  <section class="menu-section alt" id="shots" data-group="drinks">
     <div class="wrap menu-layout">
       <aside class="menu-side reveal">
         
+        <div class="ph arch"><img src="images/01-desayuno-cafe.svg" alt="Jus d’orange pressé et café" loading="lazy"></div>
         <div>
-          <span class="eyebrow">Boost</span>
-          <p class="muted">De petites doses concentrées de vitalité.</p>
+          <span class="cat-no">06 — Boost</span>
+          <h2>Shots</h2>
+          <p>De petites doses concentrées de vitalité.</p>
+          <span class="from">4 €</span>
         </div>
       </aside>
       <div class="reveal d1">
-        <div class="menu-cat-head"><h2>Shots</h2><span class="from">4 €</span></div>
-                <div class="menu-grid">
-          <article class="item">
-            <div class="item-top"><h3>Fire</h3><span class="p">4 €</span></div>
-            <p>Gingembre pur</p>
-          </article>
-          <article class="item">
-            <div class="item-top"><h3>Dtox</h3><span class="p">4 €</span></div>
-            <p>Gingembre, citron, charbon actif</p>
-          </article>
-          <article class="item">
-            <div class="item-top"><h3>Alkalizer</h3><span class="p">4 €</span></div>
-            <p>Épinard, gingembre</p>
-          </article>
+        <div class="drink-grid">
+          <div class="drink"><div class="drink-top"><h3>Fire</h3><div class="prices"><span><b>4 €</b></span></div></div><p>Gingembre pur</p></div>
+          <div class="drink"><div class="drink-top"><h3>Dtox</h3><div class="prices"><span><b>4 €</b></span></div></div><p>Gingembre, citron, charbon actif</p></div>
+          <div class="drink"><div class="drink-top"><h3>Alkalizer</h3><div class="prices"><span><b>4 €</b></span></div></div><p>Épinard, gingembre</p></div>
         </div>
         <div class="extras"><b>Supplément</b><span>Extra gingembre / citron +1 €</span></div>
       </div>
     </div>
   </section>
 
-  <section class="menu-section" id="smoothies">
+  <section class="menu-section" id="smoothies" data-group="drinks">
     <div class="wrap menu-layout">
       <aside class="menu-side reveal">
-        <img src="images/03-acai-bowl.svg" alt="Bowl de fruits" loading="lazy">
+        <div class="ph arch"><img src="images/03-acai-bowl.svg" alt="Bowl de fruits" loading="lazy"></div>
         <div>
-          <span class="eyebrow">Superfood</span>
-          <p class="muted">Onctueux, fruités et riches en super-aliments.</p>
+          <span class="cat-no">07 — Superfood</span>
+          <h2>Superfood Smoothies</h2>
+          <p>Onctueux, fruités et riches en super-aliments.</p>
+          <span class="from">7,90 €</span>
         </div>
       </aside>
       <div class="reveal d1">
-        <div class="menu-cat-head"><h2>Superfood Smoothies</h2><span class="from">7,90 €</span></div>
-                <div class="simple-list">
-          <div class="s"><b>Açaí Berries</b></div>
-          <div class="s"><b>B.A.D</b><span>Banane, avoine, dattes, lait d’avoine</span></div>
-          <div class="s"><b>Glow</b><span>Épinard, banane, mangue, lait de coco &amp; collagène</span></div>
-          <div class="s"><b>Green Bliss</b><span>Mangue, banane, lait de coco &amp; spiruline</span></div>
-          <div class="s"><b>Hangover Cure</b><span>Épinard, banane, miel, lait de coco &amp; charbon actif</span></div>
-          <div class="s"><b>Sunrise</b><span>Matcha, banane, dattes, lait d’avoine</span></div>
-          <div class="s"><b>Slow Down</b><span>Fraises, bananes, pomme, gingembre</span></div>
-          <div class="s"><b>Blend</b><span>Shot d’espresso, banane, beurre de cacahuète, dattes, lait d’avoine</span></div>
+        <div class="drink-grid">
+          <div class="drink"><div class="drink-top"><h3>Açaí Berries</h3><div class="prices"><span><b>7,90 €</b></span></div></div></div>
+          <div class="drink"><div class="drink-top"><h3>B.A.D</h3><div class="prices"><span><b>7,90 €</b></span></div></div><p>Banane, avoine, dattes, lait d’avoine</p></div>
+          <div class="drink"><div class="drink-top"><h3>Glow</h3><div class="prices"><span><b>7,90 €</b></span></div></div><p>Épinard, banane, mangue, lait de coco &amp; collagène</p></div>
+          <div class="drink"><div class="drink-top"><h3>Green Bliss</h3><div class="prices"><span><b>7,90 €</b></span></div></div><p>Mangue, banane, lait de coco &amp; spiruline</p></div>
+          <div class="drink"><div class="drink-top"><h3>Hangover Cure</h3><div class="prices"><span><b>7,90 €</b></span></div></div><p>Épinard, banane, miel, lait de coco &amp; charbon actif</p></div>
+          <div class="drink"><div class="drink-top"><h3>Sunrise</h3><div class="prices"><span><b>7,90 €</b></span></div></div><p>Matcha, banane, dattes, lait d’avoine</p></div>
+          <div class="drink"><div class="drink-top"><h3>Slow Down</h3><div class="prices"><span><b>7,90 €</b></span></div></div><p>Fraises, bananes, pomme, gingembre</p></div>
+          <div class="drink"><div class="drink-top"><h3>Blend</h3><div class="prices"><span><b>7,90 €</b></span></div></div><p>Shot d’espresso, banane, beurre de cacahuète, dattes, lait d’avoine</p></div>
         </div>
       </div>
     </div>
   </section>
 
-  <section class="menu-section" id="proteines">
+  <section class="menu-section alt" id="proteines" data-group="drinks">
     <div class="wrap menu-layout">
       <aside class="menu-side reveal">
         
+        <div class="ph arch"><img src="images/05-cafe-latte.svg" alt="Boisson servie dans la salle de NUDE" loading="lazy"></div>
         <div>
-          <span class="eyebrow">Vegan</span>
-          <p class="muted">Tous nos protein shakes sont vegan.</p>
+          <span class="cat-no">08 — Vegan</span>
+          <h2>Protein Shakes</h2>
+          <p>Tous nos protein shakes sont vegan.</p>
+          <span class="from">8,90 €</span>
         </div>
       </aside>
       <div class="reveal d1">
-        <div class="menu-cat-head"><h2>Protein Shakes</h2><span class="from">8,90 €</span></div>
-                <div class="simple-list">
-          <div class="s"><b>Protein Peanut</b></div>
-          <div class="s"><b>Protein Choco</b></div>
-          <div class="s"><b>Habibi Strong</b></div>
-          <div class="s"><b>Black Sesame</b></div>
+        <div class="drink-grid">
+          <div class="drink"><div class="drink-top"><h3>Protein Peanut</h3><div class="prices"><span><b>8,90 €</b></span></div></div></div>
+          <div class="drink"><div class="drink-top"><h3>Protein Choco</h3><div class="prices"><span><b>8,90 €</b></span></div></div></div>
+          <div class="drink"><div class="drink-top"><h3>Habibi Strong</h3><div class="prices"><span><b>8,90 €</b></span></div></div></div>
+          <div class="drink"><div class="drink-top"><h3>Black Sesame</h3><div class="prices"><span><b>8,90 €</b></span></div></div></div>
         </div>
         <div class="extras"><b>Suppléments</b><span>Extra beurre de cacahuète +1 €</span><span>Extra protéine +2 €</span><span>Extra collagène +2 €</span></div>
       </div>
     </div>
   </section>
 
-  <section class="menu-section" id="douceurs">
+  <section class="menu-section" id="douceurs" data-group="sweets">
     <div class="wrap menu-layout">
       <aside class="menu-side reveal">
-        <img src="images/01-desayuno-cafe.svg" alt="Tartine aux fraises et café" loading="lazy">
+        <div class="ph"><img src="images/01-desayuno-cafe.svg" alt="Tartine aux fraises et café" loading="lazy"></div>
         <div>
-          <span class="eyebrow">Treats</span>
-          <p class="muted">Pour accompagner un café ou pour une petite faim.</p>
+          <span class="cat-no">09 — Treats</span>
+          <h2>Douceurs</h2>
+          <p>Pour accompagner un café ou pour une petite faim.</p>
+          
         </div>
       </aside>
       <div class="reveal d1">
-        <div class="menu-cat-head"><h2>Douceurs</h2></div>
-                <div class="menu-grid">
-          <article class="item">
-            <div class="item-top"><h3>Açaí Bowl <span class="pill">Vegan</span></h3><span class="p">11 €</span></div>
+        <div class="menu-list">
+          <article class="mi">
+            <h3>Açaí Bowl <span class="pill">Vegan</span></h3>
+            <div class="prices"><span><b>11 €</b></span></div>
             
           </article>
-          <article class="item">
-            <div class="item-top"><h3>Fresh Fruits Bowl</h3><span class="p">5 €</span></div>
+          <article class="mi">
+            <h3>Fresh Fruits Bowl</h3>
+            <div class="prices"><span><b>5 €</b></span></div>
             <p>Fruits de saison</p>
           </article>
-          <article class="item">
-            <div class="item-top"><h3>Banana Bread</h3><span class="p">4,50 €</span></div>
+          <article class="mi">
+            <h3>Banana Bread</h3>
+            <div class="prices"><span><b>4,50 €</b></span></div>
             <p>Fait maison</p>
           </article>
-          <article class="item">
-            <div class="item-top"><h3>Greek Yogurt</h3><span class="p">5 €</span></div>
+          <article class="mi">
+            <h3>Greek Yogurt</h3>
+            <div class="prices"><span><b>5 €</b></span></div>
             
           </article>
-          <article class="item">
-            <div class="item-top"><h3>Protein Balls <span class="pill">Vegan</span></h3><span class="p">4,50 €</span></div>
+          <article class="mi">
+            <h3>Protein Balls <span class="pill">Vegan</span></h3>
+            <div class="prices"><span><b>4,50 €</b></span></div>
             <p>Par 2</p>
           </article>
         </div>
@@ -324,18 +347,19 @@
     </div>
   </section>
 
-  <section class="menu-section" id="cafes">
+  <section class="menu-section alt" id="cafes" data-group="coffee">
     <div class="wrap menu-layout">
       <aside class="menu-side reveal">
-        <img src="images/05-cafe-latte.svg" alt="Latte glacé" loading="lazy">
+        <div class="ph arch"><img src="images/05-cafe-latte.svg" alt="Latte glacé" loading="lazy"></div>
         <div>
-          <span class="eyebrow">Coffee</span>
-          <p class="muted">Du espresso au charcoal latte.</p>
+          <span class="cat-no">10 — Coffee</span>
+          <h2>Cafés &amp; boissons chaudes</h2>
+          <p>Du espresso au charcoal latte.</p>
+          <span class="from">Dès 2,50 €</span>
         </div>
       </aside>
       <div class="reveal d1">
-        <div class="menu-cat-head"><h2>Cafés &amp; boissons chaudes</h2><span class="from">Dès 2,50 €</span></div>
-                <div class="price-rows">
+        <div class="coffee-list">
           <div><span>Espresso</span><i></i><b>2,50 €</b></div>
           <div><span>Americano</span><i></i><b>3 €</b></div>
           <div><span>Double</span><i></i><b>3,50 €</b></div>
@@ -352,25 +376,22 @@
     </div>
   </section>
 
-  <section class="section">
-    <div class="wrap">
-      <div class="cta-band reveal">
-        <div>
-          <span class="eyebrow">À emporter</span>
-          <h2>Une envie ? Passez nous voir.</h2>
-          <p>71 Bd Gouvion-Saint-Cyr, 75017 Paris · Du lundi au vendredi, 9h00 – 16h00 (horaires indicatifs).</p>
-        </div>
-        <div class="cta-actions">
-          <a class="btn btn-light" href="tel:+33695243162">+33 6 95 24 31 62</a>
-          <a class="btn btn-outline-light" href="contact.html">Nous trouver <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-        </div>
+  <section class="section cta">
+    <div class="big-word" aria-hidden="true">NUDE</div>
+    <div class="wrap reveal">
+      <span class="eyebrow">À emporter</span>
+      <h2>Une envie ? <em>Passez nous voir.</em></h2>
+      <p>71 Bd Gouvion-Saint-Cyr, 75017 Paris · Du lundi au vendredi, 9h00 – 16h00 (horaires indicatifs).</p>
+      <div class="cta-actions">
+        <a class="btn btn-dark" href="tel:+33695243162">+33 6 95 24 31 62</a>
+        <a class="btn btn-line" href="contact.html">Nous trouver <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
       </div>
     </div>
   </section>
 </main>
 <footer class="site-footer">
   <div class="wrap">
-    <div class="footer-grid">
+    <div class="footer-top">
       <div>
         <a class="brand" href="index.html"><b>NUDE</b><span>Coffee &amp; Healthy Food</span></a>
         <p>Specialty coffee, poké bowls, jus pressés et smoothies, dans une ambiance surf-chill à deux pas de la Porte Maillot.</p>
@@ -387,13 +408,21 @@
       <div>
         <h4>Nous trouver</h4>
         <ul>
-          <li><a href="https://www.google.fr/maps/place/NUDE/@48.8803683,2.2132125,13z" target="_blank" rel="noopener">71 Bd Gouvion-Saint-Cyr, 75017 Paris</a></li>
+          <li><a href="https://www.google.fr/maps/place/NUDE/@48.8803683,2.2132125,13z" target="_blank" rel="noopener">71 Bd Gouvion-Saint-Cyr<br>75017 Paris</a></li>
           <li><a href="tel:+33695243162">+33 6 95 24 31 62</a></li>
-          <li><a href="https://www.instagram.com/nudefood_fr/" target="_blank" rel="noopener">Instagram @nudefood_fr</a></li>
-          <li>Lun. – Ven. · 9h00 – 16h00*</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Horaires</h4>
+        <ul>
+          <li>Lundi – Vendredi</li>
+          <li>9h00 – 16h00*</li>
+          <li>Samedi – Dimanche · Fermé</li>
+          <li style="font-size:.8rem;opacity:.7">* Horaires indicatifs, susceptibles de changer.</li>
         </ul>
       </div>
     </div>
+    <div class="footer-word" aria-hidden="true">NUDE</div>
     <div class="footer-bottom">
       <span>NUDE · Paris 17<sup>e</sup></span>
       <span>Site de démonstration non officiel · Démo réalisée par David Oliver</span>
